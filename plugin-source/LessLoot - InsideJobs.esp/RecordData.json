@@ -1,0 +1,36 @@
+{
+  "ModKey": "LessLoot - InsideJobs.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Stats": {
+      "Version": 0.95
+    },
+    "Author": "Hamper",
+    "Description": "Balance tweaks for Inside Jobs - Commonwealth Interiors Add-On 4.0",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCRobot.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCCoast.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCNukaWorld.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "InsideJobs.esp",
+        "FileSize": 0
+      }
+    ]
+  }
+}

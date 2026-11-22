@@ -1,0 +1,26 @@
+{
+  "ModKey": "USAFOlivia_Sparsified.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Author": "Glitchfinder",
+    "Description": "A quick update to USAF Olivia to make loot more sparse and fill the gaps left behind.",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCNukaWorld.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "PLI_USAF_Satellite_Station_Olivia.esp",
+        "FileSize": 0
+      }
+    ],
+    "INTV": "0x01000000"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "ModKey": "PLI_RoadsidePinesMotel - LessLoot.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Author": "",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "PLI_Roadside_Pines_Motel.esp",
+        "FileSize": 0
+      }
+    ]
+  }
+}

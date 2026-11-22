@@ -1,0 +1,20 @@
+{
+  "ModKey": "PLI_DarkHollows - LessLoot.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Author": "",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "PLI_Dark_Hollow_Pond.esp",
+        "FileSize": 0
+      }
+    ]
+  }
+}
